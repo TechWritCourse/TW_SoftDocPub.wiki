@@ -20,3 +20,4 @@ It's time for a mail link. Of course, fake one, then
 ####### Heading 7 **does not work because there can be only six levels of heading**
 
 Welcome to the TW_SoftDocPub wiki!
+![What a view!](https://github.com/TechWritCourse/TW_SoftDocPub/blob/main/IMG_20230815_110635.jpg)
