@@ -1,3 +1,7 @@
+**Table of Contents**
+1. [My Topic Title](#Heading-1)
+2. [My Topic Subtitle](#Heading-2)
+
 # Heading 1
 Here comes my text.
 
@@ -20,4 +24,4 @@ It's time for a mail link. Of course, fake one, then
 ####### Heading 7 **does not work because there can be only six levels of heading**
 
 Welcome to the TW_SoftDocPub wiki!
-![What a view!](https://github.com/TechWritCourse/TW_SoftDocPub/blob/main/IMG_20230815_110635.jpg)
+![What a view](https://github.com/TechWritCourse/TW_SoftDocPub/blob/main/IMG_20230815_110635.jpg)
