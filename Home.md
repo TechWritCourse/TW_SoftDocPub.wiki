@@ -8,6 +8,8 @@ a table is going to be here.
 text in col1|text in col2|text in col3
 
 ### Heading 3
+It's time for a mail link. Of course, fake one, then
+[linktofakemail](mailto:fakemale@fakedomain.com)
 
 #### Heading 4
 
