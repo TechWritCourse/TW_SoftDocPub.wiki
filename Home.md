@@ -16,10 +16,11 @@ It's time for a mail link. Of course, fake one, then
 [linktofakemail](mailto:fakemale@fakedomain.com)
 
 #### Heading 4
-We are embedding a youtube video
-
-<div align=”left”>
-	<a href=”https://www.youtube.com/watch?v=3z1jTj6jXiI”></a>
+We are embedding a YT video
+<div align="left">
+<a href="https://www.youtube.com/watch?v=yezwLp2isbY">
+<img src="https://img.youtube.com/vi/yezwLp2isbY/0.jpg" style="50%">
+</a>
 </div>
 
 ##### Heading 5
